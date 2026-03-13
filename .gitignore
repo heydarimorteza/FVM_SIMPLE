@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# build files
+*.o
+*.out
+*.exe
+a.out
+
+# generated numerical outputs
+*.dat
+
+# editor folders
+.vscode/
+.idea/
