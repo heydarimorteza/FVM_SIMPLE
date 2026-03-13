@@ -53,10 +53,10 @@ figures/ → result figures
 ## Example Results
 
 ### Temperature Field
-![Temperature](figures/contour_temperature.png)
+![Temperature](figures/contour_T.png)
 
 ### Velocity Field
-![Velocity](figures/contour_velocity.png)
+![Velocity](figures/contour_u_Tfile.png)
 
 ### Normalized Temperature Profiles
 ![Temperature profiles](figures/temperature_profiles_normalised.png)
